@@ -1,11 +1,10 @@
 {
-  "name": "imessage-mcp-server",
+  "name": "@iflow-mcp/marissamarym-imessage-mcp-server",
   "version": "0.1.0",
   "description": "An MCP server to interact with iMessage and Contacts",
-  "private": true,
   "type": "module",
   "bin": {
-    "iMessage MCP Server": "./build/index.js"
+    "iflow-mcp-marissamarym-imessage-mcp-server": "./build/index.js"
   },
   "files": [
     "build"
